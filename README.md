@@ -3,17 +3,13 @@
 ### Senior / Staff Platform Engineer & SRE
 *Building the infrastructure that lets engineering teams ship with confidence*
 
-**[LinkedIn](https://linkedin.com/in/thaneesh-aadithya)**
-**[Email](mailto:thaneeshaadithya5@gmail.com)**
-**[GitHub](https://github.com/ThaneeshAadithya)**
-**[Website](https://ThaneeshAadithya.github.io)**
-📍 Hyderabad, India
-✅ Open to Senior / Staff roles
+**[LinkedIn](https://www.linkedin.com/in/thaneeshaadithya/)** | **[Email](mailto:thaneeshaadithya5@gmail.com)** | **[GitHub](https://github.com/ThaneeshAadithya)** | **[Website](https://ThaneeshAadithya.github.io)** | 📍 Hyderabad, India | ✅ Open to Senior / Staff roles
 
 ---
 
 ## 👋 About Me
 
+```yaml
 name:        Thaneesh Aadithya
 role:        Senior / Staff Platform Engineer & SRE
 experience:  7 years
@@ -261,7 +257,7 @@ The overlap is real. The north star is different.
 If you are **hiring** for a Staff Platform Engineer or SRE role, **building** an AI infrastructure team, or want to discuss platform engineering at scale — I'd love to connect.
 
 📧 **[thaneeshaadithya5@gmail.com](mailto:thaneeshaadithya5@gmail.com)**
-💼 **[linkedin.com/in/thaneesh-aadithya](https://linkedin.com/in/thaneesh-aadithya)**
+💼 **[linkedin.com/in/thaneesh-aadithya](https://www.linkedin.com/in/thaneeshaadithya/)**
 🌐 **[ThaneeshAadithya.github.io](https://ThaneeshAadithya.github.io)**
 
 ---
