@@ -12,15 +12,16 @@
 
 ## 👤 About Me
 
-name        : Thaneesh Aadithya
-role        : Senior Platform Engineer & SRE | DevOps | Cloud Infrastructure
-experience  : 7 years
-location    : Hyderabad / Bangalore, India
-open_to     : Senior / Staff Platform Engineer · SRE · DevOps · Cloud Infrastructure
-india       : Hyderabad / Bangalore · Pan-India Remote
-global      : Remote-first companies — UTC+4–UTC+8 overlap
-visa        : USA · UK · Canada · Australia · EU
-```
+| | |
+|---|---|
+| 👤 **Name** | Thaneesh Aadithya |
+| 💼 **Role** | Senior Platform Engineer & SRE · DevOps Engineer · Cloud Infrastructure |
+| 📅 **Experience** | 7 Years |
+| 📍 **Location** | Hyderabad / Bangalore, India |
+| 🇮🇳 **India** | Hyderabad / Bangalore · Pan-India Remote |
+| 🌐 **Global** | Remote-first companies — UTC+4–UTC+8 overlap |
+| ✈️ **Visa** | USA · UK · Canada · Australia · EU |
+| 🎯 **Open To** | Senior / Staff Platform Engineer · SRE · DevOps · Cloud Infrastructure |
 
 I build and own the platform that **30+ engineering teams** rely on to ship safely — sustaining **99.9%+ uptime**, tripling deployment frequency, and cutting incident detection by **60%** through principled IaC, GitOps, SLO-based reliability engineering, and full-stack observability.
 
