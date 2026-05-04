@@ -229,7 +229,7 @@ The overlap is real. The north star is different.
 
 | | Location | Roles |
 |---|---|---|
-| 📍 | India — Hyderabad / Bangalore / Remote | Senior / Staff Platform Engineer · SRE · DevOps · Cloud Infra |
+| 📍 | India — Hyderabad / Remote | Senior / Staff Platform Engineer · SRE · DevOps · Cloud Infra |
 | 🌐 | Global Remote (UTC+4–UTC+8) | Senior / Staff Platform Engineer · SRE |
 | ✈️ | USA · UK · Canada · Australia · EU | Visa Sponsorship eligible |
 
