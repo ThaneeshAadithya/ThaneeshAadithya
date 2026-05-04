@@ -4,7 +4,7 @@
 
 > Building and operating the platform that 30+ engineering teams rely on to ship with confidence.
 
-📍 Hyderabad / Bangalore, India &nbsp;|&nbsp; 🌐 Global Remote (UTC+4–UTC+8) &nbsp;|&nbsp; ✅ Open to Work
+📍 Hyderabad, India &nbsp;|&nbsp; 🌐 Global Remote (UTC+4–UTC+8) &nbsp;|&nbsp; ✅ Open to Work
 
 🔗 [LinkedIn](https://linkedin.com/in/thaneeshaadithya) &nbsp;·&nbsp; 📧 [thaneeshaadithya5@gmail.com](mailto:thaneeshaadithya5@gmail.com) &nbsp;·&nbsp; 🌐 [ThaneeshAadithya.github.io](https://ThaneeshAadithya.github.io)
 
@@ -17,8 +17,8 @@
 | 👤 **Name** | Thaneesh Aadithya |
 | 💼 **Role** | Senior Platform Engineer & SRE · DevOps Engineer · Cloud Infrastructure |
 | 📅 **Experience** | 7 Years |
-| 📍 **Location** | Hyderabad / Bangalore, India |
-| 🇮🇳 **India** | Hyderabad / Bangalore · Pan-India Remote |
+| 📍 **Location** | Hyderabad, India |
+| 🇮🇳 **India** | Hyderabad · Pan-India Remote |
 | 🌐 **Global** | Remote-first companies — UTC+4–UTC+8 overlap |
 | ✈️ **Visa** | USA · UK · Canada · Australia · EU |
 | 🎯 **Open To** | Senior / Staff Platform Engineer · SRE · DevOps · Cloud Infrastructure |
