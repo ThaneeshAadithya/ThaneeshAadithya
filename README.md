@@ -58,7 +58,7 @@ I build and own the platform that **30+ engineering teams** rely on to ship safe
 | 📈 **SRE Practices** | SLO/SLI · error budget management · toil reduction · incident command · chaos engineering · blameless postmortems |
 | 🤖 **AI Tools** | GitHub Copilot · ChatGPT · Claude |
 | 🧠 **AI/ML Infra** | GPU NodePools (Karpenter) · vLLM · KServe · MLflow · Kubeflow Pipelines · KEDA autoscaling · SageMaker |
-| 💻 **Scripting & Tools** | Python, Bash/Shell, YAML, Go (basic), Linux, Git, Docker · JIRA · Confluence · ServiceNow |
+| 💻 **Scripting & Tools** | Python, Bash/Shell, YAML, Go (basic), Linux, Git, Docker · JIRA · Confluence |
 
 ---
 
